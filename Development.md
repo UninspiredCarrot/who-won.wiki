@@ -1,6 +1,6 @@
 # Issues
-- [ ] Build Game Logic
-- [ ] Connect UI to Game Logic
+- [x] Build Game Logic
+- [x] Connect UI to Game Logic
 - [ ] User Controls
 - [ ] Profiles
 - [ ] Analysis
@@ -11,11 +11,11 @@
 ### Requirements
 - [x] Register Players
 - [x] Start a match with said players
-- [ ] Decide who is serving
-- [ ] Increase score of player
-- [ ] End of Set logic
-- [ ] Create a new set when needed
-- [ ] Stop after 3 sets with winner and loser
+- [x] Decide who is serving
+- [x] Increase score of player
+- [x] End of Set logic
+- [x] Create a new set when needed
+- [x] Stop after 3 sets with winner and loser
 - [ ] Retirement
 - [ ] Undo
 - [ ] Doubles serving logic ?
